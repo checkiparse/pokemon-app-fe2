@@ -59,13 +59,13 @@ function PokemonApplication() {
   }
 
   return (
-    <main className="app-shell">
+    <main className="app-shell pokemon-app-page">
       <h1>Pokémons</h1>
       {loading && <p>Loading Pokémon...</p>}
       {error && <p role="alert">{error}</p>}
       {!loading && !error && (
         <>
-          <p>{pokemonList.length} Pokémon loaded.</p>
+          <p className="pokemon-count">{pokemonList.length} Pokémon loaded.</p>
           <form className="pokemon-selector" onSubmit={fetchSelectedPokemon}>
             <label htmlFor="pokemon-select">Choose a Pokémon</label>
             <select

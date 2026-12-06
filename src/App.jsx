@@ -10,7 +10,7 @@ function App() {
   }
 
   return (
-    <main className="app-shell">
+    <main className="app-shell landing-page">
       <section className="welcome-panel">
         <p className="eyebrow">151 Pokémon to explore</p>
         <h1>Discover Pokémon</h1>
