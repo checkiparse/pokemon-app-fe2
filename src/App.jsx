@@ -1,6 +1,14 @@
 import './App.css'
+import { useState } from 'react'
+import PokemonApplication from './PokemonApplication'
 
 function App() {
+  const [started, setStarted] = useState(false)
+
+  if (started) {
+    return <PokemonApplication />
+  }
+
   return (
     <main className="app-shell">
       <section className="welcome-panel">
@@ -9,7 +17,11 @@ function App() {
         <p className="intro">
           Explore the original 151 Pokémon with their stats, abilities and types.
         </p>
-        <button className="button button-primary" type="button">
+        <button
+          className="button button-primary"
+          type="button"
+          onClick={() => setStarted(true)}
+        >
           Start Pokemon App
         </button>
       </section>
