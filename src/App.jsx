@@ -22,7 +22,7 @@ function App() {
           type="button"
           onClick={() => setStarted(true)}
         >
-          Start exploring
+          Start Pokémon App
         </button>
       </section>
     </main>
