@@ -14,7 +14,7 @@
 
 .eyebrow {
   margin: 0 0 8px;
-  color: #b94b25;
+  color: #7a4a32;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.15em;
@@ -64,12 +64,12 @@ h1 {
 }
 
 .button-primary {
-  color: #fff;
-  background: #d94f30;
+  color: #20232b;
+  background: #f2d600;
 }
 
 .button-primary:hover {
-  background: #bd3f25;
+  background: #d8bf00;
 }
 
 @media (max-width: 640px) {
